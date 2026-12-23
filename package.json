@@ -63,7 +63,7 @@
     "jest-diff": "^29.5.0",
     "prettier": "^2.8.7",
     "rimraf": "^4.4.0",
-    "source-map-js": "^1.0.2",
+    "source-map-js": "^1.2.2",
     "turbo": "^1.8.3"
   },
   "peerDependencies": {
